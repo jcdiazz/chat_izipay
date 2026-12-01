@@ -1,0 +1,8 @@
+# Tema con los colores de marca de Izipay
+[theme]
+base = "light"
+primaryColor = "#FF4240"               # Rojo Izipay: acción principal / temática seleccionada
+backgroundColor = "#FFFFFF"            # Blanco puro: fondo base
+secondaryBackgroundColor = "#F5F6F8"   # Gris claro: barra lateral y contenedores
+textColor = "#333333"                  # Gris carbón: texto principal
+font = "sans-serif"
